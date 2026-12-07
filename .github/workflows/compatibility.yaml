@@ -26,3 +26,4 @@ jobs:
             --root metadata/root_history/1.root.json \
             --target-name bar \
             --output-file bar
+          cat bar
