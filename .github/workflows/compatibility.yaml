@@ -27,3 +27,38 @@ jobs:
             --target-name bar \
             --output-file bar
           cat bar
+
+  python-tuf:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read # for checking out the repository
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Download bar with python-tuf
+        run: |
+          python3 -m venv "$RUNNER_TEMP/python-tuf"
+          "$RUNNER_TEMP/python-tuf/bin/python" -m pip install tuf 'securesystemslib[crypto]'
+          "$RUNNER_TEMP/python-tuf/bin/python" - <<'PY'
+          from pathlib import Path
+          from tempfile import TemporaryDirectory
+
+          from tuf.ngclient import Updater
+
+          with TemporaryDirectory() as metadata_dir:
+              updater = Updater(
+                  metadata_dir=metadata_dir,
+                  metadata_base_url="https://kommendorkapten.github.io/tuf-repo-test-4",
+                  target_base_url="https://kommendorkapten.github.io/tuf-repo-test-4/targets",
+                  bootstrap=Path("metadata/root_history/1.root.json").read_bytes(),
+              )
+              updater.refresh()
+              target = updater.get_targetinfo("bar")
+              if target is None:
+                  raise RuntimeError("Target bar not found")
+              updater.download_target(target, filepath="bar")
+          PY
+          cat bar
