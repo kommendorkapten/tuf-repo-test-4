@@ -1,0 +1,28 @@
+name: TUF client compatibility
+
+on:
+  schedule:
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  compatibility:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read # for checking out the repository
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Download bar with tuf-js
+        run: |
+          npx --yes --package=@tufjs/cli@latest tuf download-target \
+            --metadata-base-url https://kommendorkapten.github.io/tuf-repo-test-4 \
+            --target-base-url https://kommendorkapten.github.io/tuf-repo-test-4/targets \
+            --root metadata/root_history/1.root.json \
+            --target-name bar \
+            --output-file bar
