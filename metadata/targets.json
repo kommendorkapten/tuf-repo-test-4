@@ -2,7 +2,11 @@
  "signatures": [
   {
    "keyid": "d7d2d47a3f644fc3a685bac7b39c81ed9f9cee48ff861b44fbd86b91e34e7829",
-   "sig": "30450220019f6ad81dbc6c4cdc3d40d83e05410a69393db6a30a5861801b5f3e8a34c415022100e6eabc2f700b96662b8b813e7886096679d45a0908d4c5ba28ee777c0818bfdc"
+   "sig": ""
+  },
+  {
+   "keyid": "85812bf805f3a7ef5c46b1d12ecd3e33db0b158be5e19885f56c595d75b9f556",
+   "sig": ""
   }
  ],
  "signed": {
@@ -35,14 +39,14 @@
     }
    ]
   },
-  "expires": "2027-03-12T13:49:53Z",
+  "expires": "2027-12-02T09:45:25Z",
   "spec_version": "1.0.31",
   "targets": {
    "bar": {
     "hashes": {
-     "sha256": "b5bb9d8014a0f9b1d61e21e796d78dccdf1352f23cd32812f4850b878ae4944c"
+     "sha256": "6053394829dd5ca6fd4c02f74030e72b150feb1ffccd0d64c299e003186dae2d"
     },
-    "length": 4
+    "length": 13
    },
    "new": {
     "hashes": {
@@ -57,7 +61,7 @@
     "length": 4537
    }
   },
-  "version": 25,
+  "version": 26,
   "x-tuf-on-ci-expiry-period": 360,
   "x-tuf-on-ci-signing-period": 60
  }
