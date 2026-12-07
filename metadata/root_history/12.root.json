@@ -1,0 +1,91 @@
+{
+ "signatures": [
+  {
+   "keyid": "762cb22caca65de5e9b7b6baecb84ca989d337280ce6914b6440aea95769ad93",
+   "sig": ""
+  },
+  {
+   "keyid": "97be12c057fcef9138f7592269d4d088bda9159de1ed173bf62707a866d06c17",
+   "sig": ""
+  },
+  {
+   "keyid": "85812bf805f3a7ef5c46b1d12ecd3e33db0b158be5e19885f56c595d75b9f556",
+   "sig": "3065023033894c5f88e6ab101515030378d2abc8b0b4191647a4789870ae187bd21f2d90c30e36aad1f0eaeb72d2a9f7dd9321be023100d163332aefd8d3a173f65b35a8586968b3e57cf626bdfee1fb5e88f7f758ca29de1469aa86dffc20eff96b5e037952ba"
+  }
+ ],
+ "signed": {
+  "_type": "root",
+  "consistent_snapshot": true,
+  "expires": "2027-12-07T14:09:06Z",
+  "keys": {
+   "762cb22caca65de5e9b7b6baecb84ca989d337280ce6914b6440aea95769ad93": {
+    "keytype": "ecdsa",
+    "keyval": {
+     "public": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEohqIdE+yTl4OxpX8ZxNUPrg3SL9H\nBDnhZuceKkxy2oMhUOxhWweZeG3bfM1T4ZLnJimC6CAYVU5+F5jZCoftRw==\n-----END PUBLIC KEY-----\n"
+    },
+    "scheme": "ecdsa-sha2-nistp256",
+    "x-tuf-on-ci-keyowner": "@jku"
+   },
+   "85812bf805f3a7ef5c46b1d12ecd3e33db0b158be5e19885f56c595d75b9f556": {
+    "keytype": "ecdsa",
+    "keyval": {
+     "public": "-----BEGIN PUBLIC KEY-----\nMHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEFjRUmngvxsiIqb7ms4GC2nvkKdbnMS9H\niQqDt7k0fe1QgoRfW/SZBM0avxfTa9ZaYUkOV0DU48aHasBY6rrECUNBIbFnk2wG\no9bXRBTAJ3Mi0qZ5IvZAFNFyYcg6+9qm\n-----END PUBLIC KEY-----\n"
+    },
+    "scheme": "ecdsa-sha2-nistp384",
+    "x-tuf-on-ci-keyowner": "@kommendorkapten"
+   },
+   "97be12c057fcef9138f7592269d4d088bda9159de1ed173bf62707a866d06c17": {
+    "keytype": "ecdsa",
+    "keyval": {
+     "public": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAExnRKjlKmdNwXFY1OdgIfWeyLpBPt\nBQ1dUMWkhKdGnQsOMjSldR87N7tY490eVvDScow7Qgtg8jxznX1FvVm9Uw==\n-----END PUBLIC KEY-----\n"
+    },
+    "scheme": "ecdsa-sha2-nistp256",
+    "x-tuf-on-ci-keyowner": "@-fake-1"
+   },
+   "cc21e483224653250384517b4ecf2e4356dfa758cc02d84d14123d9ab9e7f3c6": {
+    "keytype": "ecdsa",
+    "keyval": {
+     "public": "-----BEGIN PUBLIC KEY-----\nMHYwEAYHKoZIzj0CAQYFK4EEACIDYgAElZaNtCKf5aVUqiT85DVtjaSEuaQBOjXH\n+UrMllY7Il9vbl1pHlnRdcRjOdZviYgs2hjYMESQiLeVQEQD8VbDfAszMk6HDMWL\n9Ms62COveHcQc/Jf7f3iP3XXtA5uNeYL\n-----END PUBLIC KEY-----\n"
+    },
+    "scheme": "ecdsa-sha2-nistp384",
+    "x-tuf-on-ci-online-uri": "azurekms://fsn-vault-2.vault.azure.net/keys/fsnp384/5bf7cfeae8e7418ebc056c8c9e1fe7b2"
+   }
+  },
+  "roles": {
+   "root": {
+    "keyids": [
+     "762cb22caca65de5e9b7b6baecb84ca989d337280ce6914b6440aea95769ad93",
+     "97be12c057fcef9138f7592269d4d088bda9159de1ed173bf62707a866d06c17",
+     "85812bf805f3a7ef5c46b1d12ecd3e33db0b158be5e19885f56c595d75b9f556"
+    ],
+    "threshold": 1
+   },
+   "snapshot": {
+    "keyids": [
+     "cc21e483224653250384517b4ecf2e4356dfa758cc02d84d14123d9ab9e7f3c6"
+    ],
+    "threshold": 1,
+    "x-tuf-on-ci-expiry-period": 365,
+    "x-tuf-on-ci-signing-period": 60
+   },
+   "targets": {
+    "keyids": [
+     "85812bf805f3a7ef5c46b1d12ecd3e33db0b158be5e19885f56c595d75b9f556"
+    ],
+    "threshold": 1
+   },
+   "timestamp": {
+    "keyids": [
+     "cc21e483224653250384517b4ecf2e4356dfa758cc02d84d14123d9ab9e7f3c6"
+    ],
+    "threshold": 1,
+    "x-tuf-on-ci-expiry-period": 2,
+    "x-tuf-on-ci-signing-period": 1
+   }
+  },
+  "spec_version": "1.0.31",
+  "version": 12,
+  "x-tuf-on-ci-expiry-period": 365,
+  "x-tuf-on-ci-signing-period": 60
+ }
+}

@@ -10,22 +10,14 @@
   },
   {
    "keyid": "85812bf805f3a7ef5c46b1d12ecd3e33db0b158be5e19885f56c595d75b9f556",
-   "sig": "3065023100de2e57942364a62576b991a95e00c2b38657fe1729e531f4bd39432dde596c9accfaf70c93d8e76527f0ae73c1d0180a023018e09ced11d535626513af4c8c4616055fcbefa3fbbde03c5ebdb896d1cd32792cf4af8940b7b80f9a5ae067b590b432"
+   "sig": "3065023033894c5f88e6ab101515030378d2abc8b0b4191647a4789870ae187bd21f2d90c30e36aad1f0eaeb72d2a9f7dd9321be023100d163332aefd8d3a173f65b35a8586968b3e57cf626bdfee1fb5e88f7f758ca29de1469aa86dffc20eff96b5e037952ba"
   }
  ],
  "signed": {
   "_type": "root",
   "consistent_snapshot": true,
-  "expires": "2027-12-07T09:48:29Z",
+  "expires": "2027-12-07T14:09:06Z",
   "keys": {
-   "12879a64f15d4e7d8f4695a8942d62a7dc7e14b94c31626d0bfd55d0864b6587": {
-    "keytype": "ecdsa",
-    "keyval": {
-     "public": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEDEtXfpN1Iqv/ljvInD+9ZG57vx/o\n6AjClmgP+ORiHPXouVLYT0eW5QhZnGovIU0Ni4UIQDXnGRq+Hdro21Uh7Q==\n-----END PUBLIC KEY-----\n"
-    },
-    "scheme": "ecdsa-sha2-nistp256",
-    "x-tuf-on-ci-online-uri": "azurekms://fsn-vault-2.vault.azure.net/keys/ec-key-1/efcf226296c54540b1b197488663a228"
-   },
    "762cb22caca65de5e9b7b6baecb84ca989d337280ce6914b6440aea95769ad93": {
     "keytype": "ecdsa",
     "keyval": {
@@ -49,6 +41,14 @@
     },
     "scheme": "ecdsa-sha2-nistp256",
     "x-tuf-on-ci-keyowner": "@-fake-1"
+   },
+   "cc21e483224653250384517b4ecf2e4356dfa758cc02d84d14123d9ab9e7f3c6": {
+    "keytype": "ecdsa",
+    "keyval": {
+     "public": "-----BEGIN PUBLIC KEY-----\nMHYwEAYHKoZIzj0CAQYFK4EEACIDYgAElZaNtCKf5aVUqiT85DVtjaSEuaQBOjXH\n+UrMllY7Il9vbl1pHlnRdcRjOdZviYgs2hjYMESQiLeVQEQD8VbDfAszMk6HDMWL\n9Ms62COveHcQc/Jf7f3iP3XXtA5uNeYL\n-----END PUBLIC KEY-----\n"
+    },
+    "scheme": "ecdsa-sha2-nistp384",
+    "x-tuf-on-ci-online-uri": "azurekms://fsn-vault-2.vault.azure.net/keys/fsnp384/5bf7cfeae8e7418ebc056c8c9e1fe7b2"
    }
   },
   "roles": {
@@ -62,7 +62,7 @@
    },
    "snapshot": {
     "keyids": [
-     "12879a64f15d4e7d8f4695a8942d62a7dc7e14b94c31626d0bfd55d0864b6587"
+     "cc21e483224653250384517b4ecf2e4356dfa758cc02d84d14123d9ab9e7f3c6"
     ],
     "threshold": 1,
     "x-tuf-on-ci-expiry-period": 365,
@@ -76,7 +76,7 @@
    },
    "timestamp": {
     "keyids": [
-     "12879a64f15d4e7d8f4695a8942d62a7dc7e14b94c31626d0bfd55d0864b6587"
+     "cc21e483224653250384517b4ecf2e4356dfa758cc02d84d14123d9ab9e7f3c6"
     ],
     "threshold": 1,
     "x-tuf-on-ci-expiry-period": 2,
@@ -84,7 +84,7 @@
    }
   },
   "spec_version": "1.0.31",
-  "version": 11,
+  "version": 12,
   "x-tuf-on-ci-expiry-period": 365,
   "x-tuf-on-ci-signing-period": 60
  }
